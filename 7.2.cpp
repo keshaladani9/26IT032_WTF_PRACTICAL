@@ -5,7 +5,7 @@ using namespace std;
 main()
 {
     string par;
-    cout<<"********************************************\n      DOCUMENT TEXT ANALYZER   \n********************************************";
+    cout<<"********************************************\n    DOCUMENT TEXT ANALYZER  \n********************************************";
 cout<<endl<<endl;
 cout<<"Enter Paragraph : ";
     getline(cin,par);
